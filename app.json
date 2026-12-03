@@ -2,6 +2,8 @@
   "expo": {
     "name": "campus-care",
     "slug": "campus-care",
+    "scheme": "campuscare",
+    "plugins": ["expo-router"],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,5 +22,6 @@
     "web": {
       "favicon": "./assets/favicon.png"
     }
+
   }
 }

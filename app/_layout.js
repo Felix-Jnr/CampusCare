@@ -1,0 +1,11 @@
+import { Stack } from "expo-router";
+
+//main layout that wraps all the screens in the app.
+export default function RootLayout() {
+    return (
+        <Stack>
+            <Stack.screen name="(tabs)" options={{headerShown: false}} />
+        </Stack>
+        );
+
+}
