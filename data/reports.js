@@ -1,0 +1,81 @@
+//sample reports before learning firebase
+
+export const reports = [
+    {
+        id: "rep-101",
+        title: "Broken Window in Library",
+        description: "The window in the library's reading room is shattered and needs immediate repair.",
+        category: "Building Damage",
+        location: "Library, 2nd Floor",
+        coordinates: { latitude: 40.7128, longitude: -74.0060 },
+        status: "Submitted",
+        priority: "High",
+        deadline: "2024-09-15T17:00:00Z",
+        photo: "https://example.com/images/broken_window.jpg",
+        statusHistory: [
+            { status: "Reported", timestamp: "2024-09-10T10:00:00Z" },
+            { status: "Acknowledged", timestamp: "2024-09-11T12:00:00Z" },
+            { status: "Under Review", timestamp: "2024-09-12T09:30:00Z" },
+            { status: "Assigned", timestamp: "2024-09-13T14:15:00Z" },
+            { status: "In Progress", timestamp: "2024-09-14T08:45:00Z" },  
+        ],
+
+
+    },
+    {
+        id: "rep-102",
+        title: "Leaking Faucet in Dormitory",
+        description: "The faucet in the dormitory bathroom is leaking continuously, causing water wastage.",
+        category: "Plumbing",
+        location: "Dormitory, Room 204",
+        coordinates: { latitude: 40.7135, longitude: -74.0055 },
+        status: "In Progress",
+        priority: "Medium",
+        deadline: "2024-09-20T12:00:00Z",
+        photo: "https://example.com/images/leaking_faucet.jpg",
+        statusHistory: [
+            { status: "Reported", timestamp: "2024-09-11T09:00:00Z" },
+            { status: "Acknowledged", timestamp: "2024-09-12T11:30:00Z" },
+            { status: "Under Review", timestamp: "2024-09-13T10:15:00Z" },
+            { status: "Assigned", timestamp: "2024-09-14T13:45:00Z" },
+            { status: "In Progress", timestamp: "2024-09-15T15:00:00Z" },
+        ],
+    },
+    {
+        id: "rep-103",
+        title: "Malfunctioning Air Conditioner in Lecture Hall",
+        description: "The air conditioning system in the lecture hall is not functioning properly, making it uncomfortable for students.",
+        category: "Maintenance",
+        location: "Lecture Hall A, 1st Floor",
+        coordinates: { latitude: 40.7142, longitude: -74.0048 },
+        status: "Resolved",
+        priority: "High",
+        deadline: "2024-09-18T15:00:00Z",
+        photo: "https://example.com/images/malfunctioning_ac.jpg",
+        statusHistory: [
+            { status: "Reported", timestamp: "2024-09-12T08:30:00Z" },
+            { status: "Acknowledged", timestamp: "2024-09-13T10:00:00Z" },
+            { status: "Under Review", timestamp: "2024-09-14T09:45:00Z" },
+            { status: "Assigned", timestamp: "2024-09-15T11:30:00Z" },
+            { status: "In Progress", timestamp: "2024-09-16T14:00:00Z" },
+            { status: "Resolved", timestamp: "2024-09-17T16:30:00Z" },
+        ],
+    },
+    {
+        id: "rep-104",
+        title: "Graffiti on Campus Wall",
+        description: "There is graffiti on the wall near the main entrance of the campus that needs to be cleaned.",
+        category: "Building Damage",
+        location: "Main Entrance, Campus Wall",
+        coordinates: { latitude: 40.7150, longitude: -74.0035 },
+        status: "Submitted",
+        priority: "Low",
+        deadline: "2024-09-25T10:00:00Z",
+        photo: "https://example.com/images/graffiti_wall.jpg",
+        statusHistory: [
+            { status: "Reported", timestamp: "2024-09-13T07:45:00Z" },
+            { status: "Acknowledged", timestamp: "2024-09-14T09:15:00Z" },
+            { status: "Under Review", timestamp: "2024-09-15T08:30:00Z" },
+        ],
+    }
+]
