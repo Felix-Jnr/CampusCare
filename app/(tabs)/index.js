@@ -22,7 +22,13 @@ export default function ReportsScreen() {
 
     return (
         <View style={styles.container}>
-            <Text style={styles.title}>Maintenance Reports</Text>
+            <View style={styles.headerRow}>
+            <Text style={styles.headerTitle}>Maintenance Reports</Text>
+
+            <Pressable style={styles.addButton} onPress={() => router.push("/createReport")}>
+                <Text style={styles.addButtonText}>+ New Report</Text>
+            </Pressable>
+            </View>
 
             <TextInput
                 style={styles.searchInput}
@@ -141,5 +147,33 @@ const styles = StyleSheet.create({
         color: "#6B7280",
         marginTop: 4,
     },
+    headerRow:{
+        flexDirection: "row",
+        justifyContent: "space-between",
+        alignItems: "center",
+        paddingHorizontal: 16,
+        marginTop: 12,
+        marginBottom: 14,   
+    },
+    headerTitle: {
+        fontSize: 22,
+        fontWeight: "700",
+        color: "#111827",
+    },
+
+    addButton:{
+        backgroundColor: "#111827",
+        paddingVertical: 8,
+        paddingHorizontal: 14,
+        borderRadius: 20,
+        marginTop: 2,
+        
+    },
+    addButtonText: {
+        color: "#FFFFFF",
+        fontSize: 15,
+        fontWeight: "600",
+    },
+
 });
 

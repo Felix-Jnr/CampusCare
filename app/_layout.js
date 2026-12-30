@@ -5,6 +5,7 @@ export default function RootLayout() {
     return (
         <Stack>
             <Stack.Screen name="(tabs)" options={{title: "Reports", headerShown: false}} />
+            <Stack.Screen name="createReport" options= {{presentation: "modal", title: "New Report"}} />
         </Stack>
         );
 
