@@ -2,10 +2,12 @@ import { useState } from "react";
 import {View, FlatList, Text, StyleSheet, TextInput, ScrollView, Pressable} from "react-native";
 import { reports } from "../../data/reports";
 import ReportsCard from "../../components/ReportsCard";
+import { useRouter } from "expo-router";
 
 const STATUSES = ["All", "Submitted", "Under Review", "Assigned", "In Progress", "Resolved", "Verified", "Reopened"];
 
 export default function ReportsScreen() {
+    const router = useRouter();
     const [searchQuery, setSearchQuery] = useState("");
     const [selectedStatus, setSelectedStatus] = useState("All");
 
@@ -61,7 +63,7 @@ export default function ReportsScreen() {
             <FlatList
                 data={filteredReports}
                 keyExtractor={(item) => item.id}
-                renderItem={({ item }) => (<ReportsCard report={item} onPress={() => console.log("Tapped:", item.id)}
+                renderItem={({ item }) => (<ReportsCard report={item} onPress={() => router.push(`/report/${item.id}`)}
                 />
             )}
             ListEmptyComponent={
